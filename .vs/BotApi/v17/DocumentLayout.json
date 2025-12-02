@@ -7,8 +7,60 @@
       "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\osintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\riskassessmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\riskassessmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\sherlockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\sherlockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\phonescrapercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\phonescrapercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\services\\phonescraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\services\\phonescraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\models\\phonescraperresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\models\\phonescraperresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\models\\phonefoundresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\models\\phonefoundresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\ignorant\\ignorant\\core.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\ignorant\\ignorant\\core.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\ignorantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\ignorantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\holehecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\holehecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\services\\ignorantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\services\\ignorantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\services\\holeheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\services\\holeheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\sherlock\\sherlock_project\\resources\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\sherlock\\sherlock_project\\resources\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\controllers\\phonefootprintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|solutionrelative:botapi\\controllers\\phonefootprintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{68212DDD-6A83-43E3-937E-9ECEF238E663}|BotApi\\BotApi.csproj|c:\\users\\anar.amanl\u0131\\desktop\\botapi\\botapi\\botapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -26,15 +78,184 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 17,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoleheService.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\HoleheService.cs",
+              "RelativeDocumentMoniker": "BotApi\\Services\\HoleheService.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\HoleheService.cs",
+              "RelativeToolTip": "BotApi\\Services\\HoleheService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwv00AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:32:09.66Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RiskAssessmentController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\RiskAssessmentController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\RiskAssessmentController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\RiskAssessmentController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\RiskAssessmentController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAswAsBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:41:22.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhoneFoundResult.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Models\\PhoneFoundResult.cs",
+              "RelativeDocumentMoniker": "BotApi\\Models\\PhoneFoundResult.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Models\\PhoneFoundResult.cs",
+              "RelativeToolTip": "BotApi\\Models\\PhoneFoundResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:09:55.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PhoneScraperResult.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Models\\PhoneScraperResult.cs",
+              "RelativeDocumentMoniker": "BotApi\\Models\\PhoneScraperResult.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Models\\PhoneScraperResult.cs",
+              "RelativeToolTip": "BotApi\\Models\\PhoneScraperResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:09:50.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhoneScraperService.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\PhoneScraperService.cs",
+              "RelativeDocumentMoniker": "BotApi\\Services\\PhoneScraperService.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\PhoneScraperService.cs",
+              "RelativeToolTip": "BotApi\\Services\\PhoneScraperService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswCQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:09:21.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhoneScraperController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\PhoneScraperController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\PhoneScraperController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\PhoneScraperController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\PhoneScraperController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:09:11.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "core.py",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\ignorant\\ignorant\\core.py",
+              "RelativeDocumentMoniker": "BotApi\\ignorant\\ignorant\\core.py",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\ignorant\\ignorant\\core.py",
+              "RelativeToolTip": "BotApi\\ignorant\\ignorant\\core.py",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAKMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-02T06:02:46.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IgnorantService.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\IgnorantService.cs",
+              "RelativeDocumentMoniker": "BotApi\\Services\\IgnorantService.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Services\\IgnorantService.cs",
+              "RelativeToolTip": "BotApi\\Services\\IgnorantService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:57:28.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IgnorantController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\IgnorantController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\IgnorantController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\IgnorantController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\IgnorantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:50:57.812Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
+              "Title": "data.json",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\sherlock\\sherlock_project\\resources\\data.json",
+              "RelativeDocumentMoniker": "BotApi\\sherlock\\sherlock_project\\resources\\data.json",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\sherlock\\sherlock_project\\resources\\data.json",
+              "RelativeToolTip": "BotApi\\sherlock\\sherlock_project\\resources\\data.json",
+              "ViewState": "AgIAAOEEAAAAAAAAAAAawPMEAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T11:54:30.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HoleheController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\HoleheController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\HoleheController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\HoleheController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\HoleheController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:32:47.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PhoneFootprintController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\PhoneFootprintController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\PhoneFootprintController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\PhoneFootprintController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\PhoneFootprintController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:58:52.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SherlockController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\SherlockController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\SherlockController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\SherlockController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\SherlockController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:17:59.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "BotApi.http",
               "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\BotApi.http",
               "RelativeDocumentMoniker": "BotApi\\BotApi.http",
@@ -42,12 +263,11 @@
               "RelativeToolTip": "BotApi\\BotApi.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-11-25T07:26:11.621Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-25T07:26:11.621Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 15,
               "Title": "BotApi.csproj",
               "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\BotApi.csproj",
               "RelativeDocumentMoniker": "BotApi\\BotApi.csproj",
@@ -55,18 +275,17 @@
               "RelativeToolTip": "BotApi\\BotApi.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-25T07:04:31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-25T07:04:31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Program.cs",
               "RelativeDocumentMoniker": "BotApi\\Program.cs",
               "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Program.cs",
               "RelativeToolTip": "BotApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-25T06:23:49.785Z",
               "EditorCaption": ""
@@ -74,12 +293,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "OSINTController.cs",
-              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\OSINTController.cs",
-              "RelativeDocumentMoniker": "BotApi\\Controllers\\OSINTController.cs",
-              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\OSINTController.cs",
-              "RelativeToolTip": "BotApi\\Controllers\\OSINTController.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAuwFUCAAABAAAAAAAAAA==",
+              "Title": "OsintController.cs",
+              "DocumentMoniker": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\OsintController.cs",
+              "RelativeDocumentMoniker": "BotApi\\Controllers\\OsintController.cs",
+              "ToolTip": "C:\\Users\\anar.amanl\u0131\\Desktop\\BotApi\\BotApi\\Controllers\\OsintController.cs",
+              "RelativeToolTip": "BotApi\\Controllers\\OsintController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-25T06:23:20.153Z",
               "EditorCaption": ""

@@ -1,88 +1,86 @@
 [
   {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetBitcoinDetails",
-    "RelativePath": "api/osint/bitcoin/{address}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "address",
-        "Type": "System.String",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetDomainDetails",
-    "RelativePath": "api/osint/domain-details/{domain}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "domain",
-        "Type": "System.String",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetEmailDetails",
-    "RelativePath": "api/osint/email-details/{email}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "email",
-        "Type": "System.String",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "InvestigateUsername",
-    "RelativePath": "api/osint/investigate",
+    "ContainingType": "HoleheController",
+    "Method": "LookupEmail",
+    "RelativePath": "api/Holehe/lookup",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "request",
-        "Type": "BotApi.Controllers.InvestigationRequest",
+        "Type": "EmailLookupRequest",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "HoleheResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetIPDetails",
-    "RelativePath": "api/osint/ip-details/{ipAddress}",
-    "HttpMethod": "GET",
+    "ContainingType": "IgnorantController",
+    "Method": "LookupPhone",
+    "RelativePath": "api/Ignorant/lookup",
+    "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "ipAddress",
-        "Type": "System.String",
+        "Name": "request",
+        "Type": "PhoneLookupRequest",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "IgnorantResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetPhoneDetails",
-    "RelativePath": "api/osint/phone/{phoneNumber}",
+    "ContainingType": "OsintController",
+    "Method": "SearchProfile",
+    "RelativePath": "api/Osint/profile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "OsintProfileRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OsintProfileResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BotApi.Controllers.PhoneFootprintController",
+    "Method": "SearchPhoneFootprint",
+    "RelativePath": "api/phone-footprint/search/{phoneNumber}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -96,9 +94,61 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "BotApi.Controllers.AdvancedOSINTController",
-    "Method": "GetUsernameDetails",
-    "RelativePath": "api/osint/username/{username}",
+    "ContainingType": "PhoneScraperController",
+    "Method": "SearchPhone",
+    "RelativePath": "api/PhoneScraper/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PhoneSearchRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BotApi.Models.PhoneScraperResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "RiskAssessmentController",
+    "Method": "AnalyzeRisk",
+    "RelativePath": "api/RiskAssessment/analyze",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RiskAssessmentController\u002BRiskAssessmentRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "RiskAssessmentController\u002BRiskAssessmentResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BotApi.Controllers.SherlockController",
+    "Method": "SearchUsername",
+    "RelativePath": "api/sherlock/search/{username}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

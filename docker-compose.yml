@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  holehe:
+    image: my-holehe-image:latest
+    container_name: holehe-container
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  ignorant:
+    image: ignorant:latest
+    container_name: ignorant-container
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  phone-scraper:
+    build:
+      context: ./phone-scraper
+      dockerfile: Dockerfile
+    image: advanced-phone-scraper:latest
+    container_name: phone-scraper-container
+    restart: unless-stopped

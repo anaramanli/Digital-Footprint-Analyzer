@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BotApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2460df42e44aec0426ee0ef022dc3f5090f09f64")]
 [assembly: System.Reflection.AssemblyProductAttribute("BotApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BotApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -5,6 +5,12 @@
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
+
+builder.Services.AddSingleton<HoleheService>();
+builder.Services.AddSingleton<IgnorantService>();
+
+builder.Services.AddSingleton<PhoneScraperService>();
+
 builder.Services.AddSwaggerGen();
 builder.Services.AddHttpClient();
 
